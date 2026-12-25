@@ -4,7 +4,7 @@ An airline management game that runs in the browser. Pick any year from 1946 onw
 
 ▶️ **[Play the game](https://utuhhhh.github.io/airways-inc/)**. Free, nothing to install, no account. It needs a laptop or desktop.
 
-*This page describes release **v1.1.0** (25 Dec 2026).* The game is still being developed and changes often. When something breaks, the 🪳 button in the corner of every screen sends a report.
+*This page describes release **v1.2.0** (25 Dec 2026).* The game is still being developed and changes often. When something breaks, the 🪳 button in the corner of every screen sends a report.
 
 <img src="docs/screenshots/00-start-screen.png" width="720" alt="The start screen: found a new airline, take over a struggling one, or play a scenario">
 
@@ -16,7 +16,7 @@ Found a new airline in seven short steps, take over a failing one for $1, or pla
 
 <img src="docs/screenshots/01-home.png" width="720" alt="The Home page of a big London airline in 2023: what needs a decision, the week's figures, the live map and today's flights">
 
-| 🛬 **2,919** airports | 🏙️ **2,511** cities | ✈️ **306** aircraft types | 🌍 **226** countries and territories |
+| 🛬 **3,141** airports | 🏙️ **2,731** cities | ✈️ **315** aircraft types | 🌍 **230** countries and territories |
 |:---:|:---:|:---:|:---:|
 
 ## 🏢 Rivals that work like real airlines
@@ -25,7 +25,7 @@ Every game creates its own rival airlines, with different names, home cities and
 
 Rivals pay the same fuel prices, rents and taxes as you, and need the same airport slots, approvals and bank loans. They wait for the same leased aircraft and the same route approvals. They advertise, sign fuel contracts, buy and sell aircraft, open bases and pay for their accidents by the same rules. They add flights where planes are full and cut them where they are empty. They match your fare only when their own seats go unsold. Some go bankrupt, and new ones are founded where travellers have nobody to fly with.
 
-<img src="docs/screenshots/07-rivals.png" width="720" alt="The Rivals page in a 2019 game: 309 airlines with their bases, fleets, routes, passengers and health">
+<img src="docs/screenshots/07-rivals.png" width="720" alt="The Rivals page in a 2019 game: 336 rivals with their bases, fleets, routes, passengers and health">
 
 ## 📅 From 1946 into the future
 
@@ -37,15 +37,27 @@ Each period plays differently. In 1946 the aircraft are piston airliners with 20
 
 Oil shocks, recessions, wars and the pandemic are all there, but the big events move a little from game to game, so the history book is not a cheat sheet. After 2026 each game draws its own future.
 
+In the Cold War, Soviet and Chinese airspace is closed, so Europe to Tokyo goes the long way by Anchorage. The Countries page shows the rules of the day: who may fly where, taxes, loans, airports and airlines.
+
+<img src="docs/screenshots/08-countries.png" width="720" alt="The Countries page: a world map of 2023 colored by how many people fly">
+
+You choose how close it stays to the real past. Real history, alternate history with invented events, a relaxed game, or a sandbox with no rules and no game over. Each rule and each kind of crisis also has its own switch.
+
 ## 🛩️ Aircraft drawn one by one
 
-All 306 aircraft types have their own drawing, made from their real measurements and painted in your airline's colours. Pick a ready-made look, or choose the paint scheme, logo and lettering yourself.
+All 315 aircraft types have their own drawing, made from their real measurements and painted in your airline's colours. Pick a ready-made look, or choose the paint scheme, logo and lettering yourself.
 
 <img src="docs/screenshots/04-aircraft-market.png" width="720" alt="The Aircraft market in 1958: a Constellation in the colors of a Chicago airline, with its versions, prices and range">
 
 Lease or buy, new or used. A newer generation of an aircraft you already fly costs less to add than a new family, because its pilots need only a short course.
 
 <img src="docs/screenshots/05-your-aircraft.png" width="720" alt="Your aircraft: a fleet of 148, a line for each type and a card for each aircraft">
+
+## 🗺️ Routes with a stop, and days with many cities
+
+A long route can land on the way and sell seats on each part, where the traffic rights of the time allow it. An aircraft can fly on from one city to another and be home by evening.
+
+There are also 80 seaplane bases, with floatplanes and the big flying boats of the 1940s and 1950s.
 
 ## 🧳 Passengers who make their own choices
 
@@ -60,6 +72,14 @@ For each trip, business travellers, holidaymakers and budget travellers weigh th
 Fares and services have a page each. On Easy the game shows the best fare. On Hard you find it yourself.
 
 <img src="docs/screenshots/06-fares.png" width="720" alt="The Fares page of a London airline: fare level by class, the likely profit, and which travellers it suits">
+
+Food, lounges and extras have their own page, with your airports and what each choice costs.
+
+<img src="docs/screenshots/10-services.png" width="720" alt="The Services page of a London airline: its airports, the lounge and the priority lane at Heathrow">
+
+Design each cabin from above, then fit it on one aircraft or on every aircraft that shares it.
+
+<img src="docs/screenshots/09-cabin.png" width="720" alt="Cabin and upgrades: an aircraft cabin seen from above, with seats, screens and upgrades to choose">
 
 ## The rest of the job
 
@@ -84,11 +104,8 @@ Airways Inc. is made by one person. The code is written with Anthropic's Claude 
 
 ## 🔜 Coming next
 
-- Flights with a stop on the way, selling seats on each leg.
-- Multi-city days: one aircraft flies a chain of different routes and is back at its base by night.
+- Fixes for what players report about this version.
 - Airport slots that airlines own, lose and trade.
-- More small airports on every continent.
-- An alternate history mode, where the big events turn out differently.
 
 ## 📦 Later
 
@@ -99,10 +116,11 @@ Airways Inc. is made by one person. The code is written with Anthropic's Claude 
 ## Release notes
 <!-- releases:start -->
 <details>
-<summary><b>Release notes</b> — 69 releases, latest <b>v1.1.0</b> (25 Dec 2026). Click to open.</summary>
+<summary><b>Release notes</b> — 70 releases, latest <b>v1.2.0</b> (25 Dec 2026). Click to open.</summary>
 
 | Release | Date | What changed |
 |---|---|---|
+| **v1.2.0** | 25 Dec 2026 | Flights with a stop, multi-city days, a Countries page, seaplanes, and your own version of history |
 | **v1.1.0** | 25 Dec 2026 | Every aircraft redrawn, new pages for fares, marketing and aircraft, and one set of rules for everyone |
 | **v1.0.0** | 24 Dec 2026 | A new name, a new look, and rivals that play by your rules |
 | **v0.9.25** | 20 Dec 2026 | Real fares from 1946, fairer early years, new map borders and relief |
