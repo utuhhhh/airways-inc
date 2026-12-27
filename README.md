@@ -4,7 +4,7 @@ An airline management game that runs in the browser. Pick any year from 1946 onw
 
 ▶️ **[Play the game](https://utuhhhh.github.io/airways-inc/)**. Free, nothing to install, no account. It needs a laptop or desktop.
 
-*This page describes release **v1.2.3** (27 Dec 2026).* The game is still being developed and changes often. When something breaks, the 🪳 button in the corner of every screen sends a report.
+*This page describes release **v1.2.4** (27 Dec 2026).* The game is still being developed and changes often. When something breaks, the 🪳 button in the corner of every screen sends a report.
 
 <img src="docs/screenshots/00-start-screen.png" width="720" alt="The start screen: found a new airline, take over a struggling one, or play a scenario">
 
@@ -116,10 +116,11 @@ Airways Inc. is made by one person. The code is written with Anthropic's Claude 
 ## Release notes
 <!-- releases:start -->
 <details>
-<summary><b>Release notes</b> — 73 releases, latest <b>v1.2.3</b> (27 Dec 2026). Click to open.</summary>
+<summary><b>Release notes</b> — 74 releases, latest <b>v1.2.4</b> (27 Dec 2026). Click to open.</summary>
 
 | Release | Date | What changed |
 |---|---|---|
+| **v1.2.4** | 27 Dec 2026 | Clearer new-game setup, better pages on big screens, and fixes from the full test set |
 | **v1.2.3** | 27 Dec 2026 | New route page and newspaper, maps you can move, flight hours that consider rivals, step by step end of Soviet travel |
 | **v1.2.2** | 26 Dec 2026 | A new Rivals page, cabins class by class, and no more charter airlines |
 | **v1.2.1** | 26 Dec 2026 | The big page refresh, passengers who react to your changes, and rivals that differ in every game |
