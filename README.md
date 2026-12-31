@@ -4,7 +4,7 @@ An airline management game that runs in the browser. Pick any year from 1946 onw
 
 ▶️ **[Play the game](https://utuhhhh.github.io/airways-inc/)**. Free, nothing to install, no account. It needs a laptop or desktop.
 
-*This page describes release **v1.2.4** (27 Dec 2026).* The game is still being developed and changes often. When something breaks, the 🪳 button in the corner of every screen sends a report.
+*This page describes release **v1.3.0** (31 Dec 2026).* The game is still being developed and changes often. When something breaks, the 🪳 button in the corner of every screen sends a report.
 
 <img src="docs/screenshots/00-start-screen.png" width="720" alt="The start screen: found a new airline, take over a struggling one, or play a scenario">
 
@@ -23,7 +23,7 @@ Found a new airline in seven short steps, take over a failing one for $1, or pla
 
 Every game creates its own rival airlines, with different names, home cities and networks each time: around 300 in a 2019 game, around 125 in 1946. All of them are invented. No real airline appears in the game.
 
-Rivals pay the same fuel prices, rents and taxes as you, and need the same airport slots, approvals and bank loans. They wait for the same leased aircraft and the same route approvals. They advertise, sign fuel contracts, buy and sell aircraft, open bases and pay for their accidents by the same rules. They add flights where planes are full and cut them where they are empty. They match your fare only when their own seats go unsold. Some go bankrupt, and new ones are founded where travellers have nobody to fly with.
+Rivals pay the same fuel prices, rents and taxes as you, and need the same approvals and bank loans. They wait for the same leased aircraft and the same route approvals. They advertise, sign fuel contracts, buy and sell aircraft, open bases and pay for their accidents by the same rules. They add flights where planes are full and cut them where they are empty. They match your fare only when their own seats go unsold. Some go bankrupt, and new ones are founded where travellers have nobody to fly with.
 
 <img src="docs/screenshots/07-rivals.png" width="720" alt="The Rivals page in a 2019 game: 336 rivals with their bases, fleets, routes, passengers and health">
 
@@ -41,7 +41,7 @@ In the Cold War, Soviet and Chinese airspace is closed, so Europe to Tokyo goes 
 
 <img src="docs/screenshots/08-countries.png" width="720" alt="The Countries page: a world map of 2023 colored by how many people fly">
 
-You choose how close it stays to the real past. Real history, alternate history with invented events, a relaxed game, or a sandbox with no rules and no game over. Each rule and each kind of crisis also has its own switch.
+You choose how close it stays to the real past. A free market with real events but no red tape, strict real history, alternate history with invented events, or a sandbox with no rules and no game over. Each rule and each kind of crisis also has its own switch.
 
 ## 🛩️ Aircraft drawn one by one
 
@@ -85,7 +85,7 @@ Design each cabin from above, then fit it on one aircraft or on every aircraft t
 
 | | |
 |---|---|
-| 🕐 **Timetables** | departure times, airport slots, night curfews |
+| 🕐 **Timetables** | departure times, night curfews |
 | 🛩️ **Fleet** | new or used, bought or leased, cabins class by class, maintenance, your own paint |
 | 🎫 **Customers** | fares per class, bag and seat fees, catering, marketing, reviews |
 | 👩‍✈️ **People** | pilots, cabin crew and engineers, pay claims and strikes |
@@ -105,7 +105,6 @@ Airways Inc. is made by one person. The code is written with Anthropic's Claude 
 ## 🔜 Coming next
 
 - Fixes for what players report about this version.
-- Airport slots that airlines own, lose and trade.
 
 ## 📦 Later
 
@@ -116,10 +115,11 @@ Airways Inc. is made by one person. The code is written with Anthropic's Claude 
 ## Release notes
 <!-- releases:start -->
 <details>
-<summary><b>Release notes</b> — 74 releases, latest <b>v1.2.4</b> (27 Dec 2026). Click to open.</summary>
+<summary><b>Release notes</b> — 75 releases, latest <b>v1.3.0</b> (31 Dec 2026). Click to open.</summary>
 
 | Release | Date | What changed |
 |---|---|---|
+| **v1.3.0** | 31 Dec 2026 | Scheduling rebuilt, rivals with a character, and a free market |
 | **v1.2.4** | 27 Dec 2026 | Clearer new-game setup, better pages on big screens, and fixes from the full test set |
 | **v1.2.3** | 27 Dec 2026 | New route page and newspaper, maps you can move, flight hours that consider rivals, step by step end of Soviet travel |
 | **v1.2.2** | 26 Dec 2026 | A new Rivals page, cabins class by class, and no more charter airlines |
